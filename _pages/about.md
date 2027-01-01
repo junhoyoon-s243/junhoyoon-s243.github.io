@@ -32,7 +32,7 @@ My research leverages machine learning, network science, and econometrics to der
 
 ## <span style="font-size: 24px;"> Select Awards </span>
 
-- Ballard and Seashore Dissertation Fellowship ($10,000), The University of Iowa
+- Ballard and Seashore Dissertation Fellowship ($10,000), The University of Iowa 2024
 - Best Student Paper, INFORMS Workshop on Data Science 2022
 - 2nd place, University of Iowa Soccer World Cup 2022
 - Runner-up ($4,000),  Expedia & Enter Data Science Competition 2020
